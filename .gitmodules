@@ -1,3 +1,7 @@
 [submodule "hypr"]
 	path = hypr
 	url = https://github.com/Joeljm1/hyprdots.git
+
+[submodule "nvim"]
+	path = nvim
+	url = https://github.com/Joeljm1/kickstart.nvim.git
