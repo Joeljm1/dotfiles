@@ -1,0 +1,3 @@
+[submodule "hypr"]
+	path = hypr
+	url = https://github.com/Joeljm1/hyprdots.git
